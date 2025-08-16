@@ -1,0 +1,32 @@
+{
+  "platform": "Lightning.ai",
+  "session_start": "2025-08-16T17:32:06.429681",
+  "setup_start": 1755365526.4296675,
+  "phases": {
+    "setup": 2.8645617961883545,
+    "model_creation": 1.0102248191833496,
+    "data_loading": 3.4826974868774414,
+    "training": 1321.554183959961,
+    "total_session": 1539.4570331573486
+  },
+  "args": {
+    "epochs": 5,
+    "subset_size": null,
+    "batch_size": 192,
+    "create_plots": true
+  },
+  "gpu": {
+    "name": "NVIDIA H100 80GB HBM3",
+    "memory_gb": 84.942848
+  },
+  "training_start": "2025-08-16T17:32:14.018776",
+  "training_end": "2025-08-16T17:54:15.572960",
+  "session_end": "2025-08-16T17:57:45.886714",
+  "results": {
+    "best_val_acc": 98.87420814479638,
+    "best_epoch": 5,
+    "test_accuracy": 0.9894774905080456,
+    "crop_accuracy": 0.9795458205830246,
+    "weed_accuracy": 0.9923528863191271
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "micro_average_auc": 0.9999430411485238,
+  "macro_average_auc": 0.9999140289506436,
+  "crops_vs_weeds_auc": 0.9997514347856904,
+  "per_class_auc": {
+    "asian-flatsedge": 1.0,
+    "bean": 0.9999699039205585,
+    "bloodscale-sedge": 1.0,
+    "cockspur-grass": 0.9999995359337424,
+    "cooper-leaf": 0.9999998499671129,
+    "corn": 0.9997717330319318,
+    "early-barnyard-grass": 0.9999230713535822,
+    "fall-panicum": 0.9999980683951356,
+    "finger-grass": 0.9999975212952411,
+    "foxtail-millet": 0.9996488080167241,
+    "goosefoot": 1.0,
+    "great-millet": 0.9993891607917229,
+    "green-foxtail": 0.9999938465813789,
+    "green-gram": 0.9999777703537237,
+    "henbit": 1.0,
+    "indian-goosegrass": 0.9999584983785401,
+    "livid-pigweed": 0.9999991666289982,
+    "nipponicus-sedge": 1.0,
+    "peanut": 0.9999222865335389,
+    "perilla": 0.9999494007218962,
+    "poa-annua": 0.9998880009412446,
+    "proso-millet": 0.9995422885040095,
+    "purslane": 0.9999999560599754,
+    "red-bean": 0.9997743046500892,
+    "redroot-pigweed": 0.9999969665295537,
+    "sesame": 0.9998777206783545,
+    "smooth-pigweed": 0.9999996999864394,
+    "white-goosefoot": 0.9999993800993665
+  },
+  "best_class": {
+    "name": "asian-flatsedge",
+    "auc": 1.0
+  },
+  "worst_class": {
+    "name": "great-millet",
+    "auc": 0.9993891607917229
+  }
+}
