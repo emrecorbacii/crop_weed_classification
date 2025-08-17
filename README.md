@@ -52,6 +52,9 @@ python train_lightning.py
 ### Test
 Model otomatik olarak test edilir ve sonuçlar `test_results/` klasörüne kaydedilir.
 
+**Eğitilmiş Model**: [HuggingFace'te İndir](https://huggingface.co/emrecorbaci/cwd_best_model) 
+
+
 ## 🌱 Desteklenen Sınıflar
 
 ### Tarım Ürünleri (7)
@@ -94,7 +97,7 @@ data/
 Proje şu çıktıları üretir:
 - **Confusion Matrix**: Sınıf bazlı performans matrisi
 - **ROC Curves**: Her sınıf için ROC eğrileri 
-- **Precision-Recall**: Hassasiyet-geri çağırma eğrileri
+- **Precision-Recall**: Precision-Recall eğrileri
 - **Training Curves**: Eğitim sürecinin grafiksel gösterimi
 - **Metrics**: Detaylı performans metrikleri
 

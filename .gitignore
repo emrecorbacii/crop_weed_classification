@@ -81,3 +81,4 @@ Desktop.ini
 runs/
 tensorboard_logs/
 
+checkpoints/cwd_best_model.pth
