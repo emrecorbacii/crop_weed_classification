@@ -22,8 +22,12 @@ wheels/
 MANIFEST
 
 
-# Checkpoints - keep best model but ignore specific checkpoint
+# Checkpoints - ignore large model files
+checkpoints/best_model.pth
 checkpoints/checkpoint_epoch_5.pth
+
+# Large model files 
+models/inat21_resnet101.pth
 
 # Jupyter Notebook
 .ipynb_checkpoints
